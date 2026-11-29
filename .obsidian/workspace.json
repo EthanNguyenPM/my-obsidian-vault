@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b581565fe195a175",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Table/(Test 27) The table below shows information about spending on health in five different countries in 2002..md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "(Test 27) The table below shows information about spending on health in five different countries in 2002."
-            }
-          },
-          {
             "id": "f24afca5da1fad54",
             "type": "leaf",
             "state": {
@@ -62,9 +48,23 @@
               "icon": "lucide-file",
               "title": "(Test 25) Some people think that certain old buildings are more worth preserving than the other ones. Which types of old buildings should be preserved? Do you think that the advantages of preserving these old buildings outweigh the disadvantages?"
             }
+          },
+          {
+            "id": "b581565fe195a175",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Line/(Test 28) The chart below shows the unemployment rate and the number of people leaving Ireland from 1988 to 2008..md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "(Test 28) The chart below shows the unemployment rate and the number of people leaving Ireland from 1988 to 2008."
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -123,8 +123,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 336.5,
-    "collapsed": true
+    "width": 336.5
   },
   "right": {
     "id": "9d566625d0a20a94",
@@ -272,16 +271,20 @@
       "operon:Open Pinned Tasks": false
     }
   },
-  "active": "dbe14d5657bb3253",
+  "active": "b581565fe195a175",
   "lastOpenFiles": [
+    "01 - Projects/IELTS/Forecast 3/Writing/Task 2/Positive and Negative/(Test 27) Nowadays, young people admire media and sports stars, even though they do not set a good example. Do you think this is a positive or negative development?.md",
+    "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Line/(Test 28) The chart below shows the unemployment rate and the number of people leaving Ireland from 1988 to 2008..md",
+    "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Line/Pasted Images/Pasted image 20261129110641.png",
+    "01 - Projects/IELTS/Forecast 3/Writing/Task 2/Agree to Disagree/(Test 26) Nowadays, celebrities are more famous for their glamour and wealth than for their achievements, and this is a bad example for adolescents. To what extent do you agree or disagree?.md",
+    "01 - Projects/IELTS/Forecast 3/Writing Forecast band 7.5 quý 3 năm 2026 update lần 4.pdf",
+    "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Table/(Test 27) The table below shows information about spending on health in five different countries in 2002..md",
     "02 - Areas/Health/How to breath properly like an athlete while running or jogging.md",
     "Pasted Images/Pasted image 20261119140618.png",
     "Pasted Images/Pasted image 20261119140103.png",
     "Pasted Images",
-    "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Table/(Test 27) The table below shows information about spending on health in five different countries in 2002..md",
     "dark l and r sound.md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Table/Pasted Images/Pasted image 20261117222621.png",
-    "01 - Projects/IELTS/Forecast 3/Writing/Task 2/Agree to Disagree/(Test 26) Nowadays, celebrities are more famous for their glamour and wealth than for their achievements, and this is a bad example for adolescents. To what extent do you agree or disagree?.md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Process/(Test 26) The diagram below shows the process of producing smoked fish..md",
     "01 - Projects/Viết luận chất như nước cất/CBA (Context-based argument).md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Process/test.md",
@@ -290,7 +293,6 @@
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Process/(Test 16) The diagram below describes the structure of a home smokery and how it works..md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Process/(Test 13) The diagram below shows how a simple water filter is constructed and how it functions to produce clean drinking water..md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 1/Process/Pasted Images/Pasted image 20261116140512.png",
-    "01 - Projects/IELTS/Forecast 3/Writing Forecast band 7.5 quý 3 năm 2026 update lần 4.pdf",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 2/Advantage Disadvantage/(Test 25) Some people think that certain old buildings are more worth preserving than the other ones. Which types of old buildings should be preserved? Do you think that the advantages of preserving these old buildings outweigh the disadvantages?.md",
     "01 - Projects/Viết luận chất như nước cất/Các phương pháp viết luận trở nên hay hơn.md",
     "Operon/Tables/Default table.table",
@@ -305,10 +307,7 @@
     "99 - Extras/Templates/Template, project template.md",
     "02 - Areas/Career/Programming/Python Learning.md",
     "01 - Projects/IELTS/Forecast 3/Writing/Task 2/Agree to Disagree/(Test 24) It is a natural process for animal species to become extinct. There is no reason why people should try to prevent this from happening. To what extent do you agree or disagree?.md",
-    "01 - Projects/Viết luận chất như nước cất/TCA (Temporal contrast analysis).md",
     "01 - Projects/Viết luận chất như nước cất/Viết luận chất như nước cất book.pdf",
-    "01 - Projects/Viết luận chất như nước cất/CTA (Characteristic-trait association).md",
-    "03 - Resources/Ielts/Writing/Task 2/Temporary/TCA/The internet has revolutionized learning.md",
     "01 - Projects/Viết luận chất như nước cất",
     "01 - Projects/Finish the AWS solution architecture associate course",
     "04 - Daily/2026/11-November",
@@ -320,7 +319,6 @@
     "Excalidraw/Pasted Images/Pasted image 20261109080721.png",
     "Pasted image 20250705143527.png",
     "enhanced_cheese_process.png",
-    "03 - Resources/Images bank/Meme/brain won't sleep.jpeg",
-    "03 - Resources/Images bank/Meme/62da72eed4da4b0a93c12a58d5f932ee.jpg"
+    "03 - Resources/Images bank/Meme/brain won't sleep.jpeg"
   ]
 }
