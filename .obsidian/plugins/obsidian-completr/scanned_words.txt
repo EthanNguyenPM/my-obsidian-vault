@@ -9568,6 +9568,7 @@ hHyY
 halved
 hung
 housed
+hydroelectric
 my
 moment
 modification
@@ -58505,6 +58506,7 @@ ashore
 accomplishments
 admiration
 advance
+altering
 guess
 get
 gUp
@@ -91357,6 +91359,7 @@ registered
 retired
 removable
 reckless
+reservoir
 plan
 plugin
 pay
